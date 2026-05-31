@@ -1,0 +1,5 @@
+{
+  "Replace": {
+    "passthrough.go": "overlay/passthrough.go"
+  }
+}
